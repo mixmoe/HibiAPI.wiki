@@ -40,6 +40,7 @@
     - `python main.py` 直接运行, 如果有未生成的配置文件会报错退出
     - 进入`config`目录修改对应的配置文件
     - **注意!后缀为.default.yml的配置文件为默认配置文件,不建议修改**
+    - 你也可以选择[通过环境变量进行配置](https://github.com/mixmoe/HibiAPI/wiki/Advanced#%E4%BD%BF%E7%94%A8%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E4%BB%A3%E6%9B%BF%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
 
 2. 运行程序
     - 在虚拟环境中直接输入 `python main.py` 即可
