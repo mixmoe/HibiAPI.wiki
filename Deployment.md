@@ -39,12 +39,12 @@ pip install hibiapi
 
 ## 运行程序
 
-- 选择一个你喜欢的目录以存放配置文件等信息
+- 选择一个你喜欢的目录作为程序的工作目录
 
-- 在该目录下终端输入`hibiapi`直接运行
-  - 如果出错, 可以尝试用`python -m hibiapi`代替 
+- 在该目录下终端输入`hibiapi run`直接运行
+  - 如果出错, 可以尝试用`python -m hibiapi run`代替 
 
-- 如果是第一次启动,程序会自动退出
+- 如果您是第一次启动, 可以使用 `hibiapi config` 命令来生成配置文件
   - 此时请进入`config`目录修改对应的配置文件
     - 改完以后记得退回上层目录
   - 你也可以选择[通过环境变量进行配置](https://github.com/mixmoe/HibiAPI/wiki/Advanced#%E4%BD%BF%E7%94%A8%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E4%BB%A3%E6%9B%BF%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
